@@ -1,0 +1,16 @@
+[33maf419a7[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m Workshop 1: initialize Spring Boot project and entities
+ .../autoloc/autolocapi/AutolocApiApplication.java  | 13 [32m+++++++++[m
+ .../java/autoloc/autolocapi/domain/Agence.java     | 27 [32m++++++++++++++++++[m
+ .../java/autoloc/autolocapi/domain/Client.java     | 31 [32m+++++++++++++++++++++[m
+ .../java/autoloc/autolocapi/domain/Contrat.java    | 28 [32m+++++++++++++++++++[m
+ .../java/autoloc/autolocapi/domain/Employe.java    | 30 [32m++++++++++++++++++++[m
+ .../java/autoloc/autolocapi/domain/Equipement.java | 24 [32m++++++++++++++++[m
+ .../autoloc/autolocapi/domain/Maintenance.java     | 28 [32m+++++++++++++++++++[m
+ .../autoloc/autolocapi/domain/ModePaiement.java    |  7 [32m+++++[m
+ .../java/autoloc/autolocapi/domain/Paiement.java   | 32 [32m++++++++++++++++++++++[m
+ .../autoloc/autolocapi/domain/Reservation.java     | 32 [32m++++++++++++++++++++++[m
+ .../autoloc/autolocapi/domain/RoleEmploye.java     |  6 [32m++++[m
+ .../autolocapi/domain/StatutReservation.java       |  8 [32m++++++[m
+ .../java/autoloc/autolocapi/domain/Vehicule.java   | 28 [32m+++++++++++++++++++[m
+ .../autolocapi/AutolocApiApplicationTests.java     | 13 [32m+++++++++[m
+ 14 files changed, 307 insertions(+)
